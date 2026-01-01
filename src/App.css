@@ -1,0 +1,62 @@
+.App{
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 50px;
+  margin-top: 10px;
+}
+
+/* Container to keep input and button on the same line or nicely stacked */
+.input-group {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  width: 80%;
+  max-width: 500px;
+}
+
+/* The Input Field */
+.task-input {
+  flex: 1; /* This makes the input take up all available space */
+  padding: 12px 15px;
+  border: 2px solid #e2e8f0;
+  border-radius: 8px;
+  font-size: 16px;
+  outline: none;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+/* Change border color when user clicks inside input */
+.task-input:focus {
+  border-color: #3b82f6; /* A nice blue */
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.2);
+}
+
+/* The Add Button */
+.add-button {
+  padding: 12px 20px;
+  background-color: #3b82f6;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+/* Darken button on hover */
+.add-button:hover {
+  background-color: #2563eb;
+  transform: translateY(-1px); /* Slight lift effect */
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.15);
+}
+
+/* Slightly shrink button when clicked */
+.add-button:active {
+  transform: translateY(0);
+  background-color: #1d4ed8;
+}
